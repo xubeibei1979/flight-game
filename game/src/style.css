@@ -1,0 +1,13 @@
+/* Aurora Ridge — full-window stage, canvas letterboxed to 16:9 */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b1026;overflow:hidden;
+  font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:#eaf6ff}
+#stage{position:relative;width:100vw;height:100vh;display:grid;place-items:center;
+  background:radial-gradient(120% 120% at 50% 0%,#1b2a52 0%,#0b1026 70%)}
+#game{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;
+  box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:crosshair}
+#hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);
+  padding:6px 14px;border-radius:999px;background:rgba(6,14,30,.55);
+  border:1px solid rgba(140,220,255,.25);font-size:13px;letter-spacing:.02em;
+  white-space:nowrap;pointer-events:none}
+@media (max-height:560px){#hint{display:none}}
